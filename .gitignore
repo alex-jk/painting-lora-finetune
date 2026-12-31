@@ -172,3 +172,8 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Personal photos, generated images and third-party style paintings (repo is public)
+summer photos for book/
+input_images/watercolor_styles/
+output/
